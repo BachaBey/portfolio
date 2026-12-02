@@ -1,0 +1,9 @@
+node_modules
+dist
+
+# secrets and local tooling
+.env*.local
+.vercel
+
+# .env only holds the public site address (no secrets)
+!.env

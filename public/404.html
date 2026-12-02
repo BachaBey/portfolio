@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 · Mohamed Amine Bacha</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b0b0c'/><circle cx='16' cy='16' r='6' fill='%23ff5a1f'/></svg>" />
+  <script>
+    try {
+      var t = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+  <style>
+    :root { --bg:#0b0b0c; --fg:#ece7dd; --fg-2:#bdb7ab; --muted:#858076; --line:rgba(236,231,221,.14); --accent:#ff5a1f; --accent-ink:#0b0b0c; --metal:#2a2a2e; }
+    [data-theme='light'] { --bg:#efebe3; --fg:#141311; --fg-2:#3d3a35; --muted:#736e65; --line:rgba(20,19,17,.14); --accent:#e5480f; --accent-ink:#fff; --metal:#d9d3c7; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      background: var(--bg); color: var(--fg); font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      display: grid; place-items: center; overflow: hidden;
+      background-image: radial-gradient(circle at 1px 1px, var(--line) 1px, transparent 0); background-size: 28px 28px;
+    }
+    main { width: min(980px, 92vw); display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; }
+    .mono { font-family: ui-monospace, 'JetBrains Mono', monospace; }
+    .code { font-size: clamp(90px, 16vw, 190px); font-weight: 800; letter-spacing: -.06em; line-height: .85; margin: 0; }
+    .code span { color: var(--accent); }
+    h1 { font-size: clamp(24px, 3.2vw, 38px); letter-spacing: -.02em; margin: 18px 0 12px; line-height: 1.1; }
+    p { color: var(--fg-2); line-height: 1.6; margin: 0 0 26px; max-width: 40ch; }
+    .kicker { color: var(--accent); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+    .btns { display: flex; gap: 12px; flex-wrap: wrap; }
+    a.btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; text-decoration: none; font-weight: 600; border: 1px solid var(--fg); transition: transform .3s, background .3s, color .3s; }
+    a.btn.solid { background: var(--fg); color: var(--bg); }
+    a.btn.ghost { color: var(--fg); border-color: var(--line); }
+    a.btn:hover { transform: translateY(-2px); background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+    svg { width: 100%; height: auto; overflow: visible; }
+    .metal { fill: var(--metal); stroke: var(--fg-2); stroke-width: 2; }
+    .limb { stroke: var(--fg-2); stroke-width: 26; stroke-linecap: round; }
+    .limb-in { stroke: var(--metal); stroke-width: 22; stroke-linecap: round; }
+    .joint { fill: var(--bg); stroke: var(--accent); stroke-width: 3; }
+    .floor { stroke: var(--line); stroke-width: 2; }
+    .page { fill: var(--fg); }
+    .page-lines { stroke: var(--bg); stroke-width: 3; stroke-linecap: round; opacity: .5; }
+    .arm { transform-origin: 90px 330px; animation: arm 4.8s cubic-bezier(.6,0,.3,1) infinite; }
+    .fore { transform-origin: 200px 175px; animation: fore 4.8s cubic-bezier(.6,0,.3,1) infinite; }
+    .claw-l { transform-origin: 318px 190px; animation: clawl 4.8s ease infinite; }
+    .claw-r { transform-origin: 318px 190px; animation: clawr 4.8s ease infinite; }
+    .drop { animation: drop 4.8s cubic-bezier(.5,0,.75,0) infinite; transform-origin: 330px 240px; }
+    .shadow { fill: var(--fg); opacity: .12; animation: shadow 4.8s ease infinite; transform-origin: 360px 352px; }
+    @keyframes arm { 0%, 100% { transform: rotate(-6deg); } 30%, 55% { transform: rotate(2deg); } }
+    @keyframes fore { 0%, 100% { transform: rotate(8deg); } 30%, 55% { transform: rotate(-4deg); } }
+    @keyframes clawl { 0%, 34% { transform: rotate(0); } 40%, 92% { transform: rotate(-24deg); } 100% { transform: rotate(0); } }
+    @keyframes clawr { 0%, 34% { transform: rotate(0); } 40%, 92% { transform: rotate(24deg); } 100% { transform: rotate(0); } }
+    @keyframes drop {
+      0%, 36% { transform: translate(0, 0) rotate(0); opacity: 1; }
+      50% { transform: translate(18px, 96px) rotate(24deg); animation-timing-function: cubic-bezier(.2,.6,.4,1); }
+      58% { transform: translate(28px, 66px) rotate(40deg); animation-timing-function: cubic-bezier(.5,0,.75,0); }
+      66% { transform: translate(36px, 100px) rotate(82deg); }
+      72%, 88% { transform: translate(38px, 100px) rotate(90deg); opacity: 1; }
+      96%, 100% { transform: translate(38px, 100px) rotate(90deg); opacity: 0; }
+    }
+    @keyframes shadow { 0%, 36% { transform: scaleX(.4); opacity: .05; } 66%, 88% { transform: scaleX(1); opacity: .16; } 100% { transform: scaleX(.4); opacity: .05; } }
+    @media (max-width: 760px) { main { grid-template-columns: 1fr; gap: 10px; text-align: left; } .art { order: -1; max-width: 320px; } body { overflow: auto; padding: 30px 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div>
+      <span class="mono kicker">Error 404 · page not found</span>
+      <p class="code mono">4<span>0</span>4</p>
+      <h1>This page slipped out of my gripper.</h1>
+      <p>The link you followed doesn't lead anywhere. My robot arm is still practising. The rest of the portfolio is right where I left it.</p>
+      <div class="btns">
+        <a class="btn solid" href="/">Back to the portfolio →</a>
+        <a class="btn ghost" href="/#projects">See my projects</a>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 460 380">
+        <line x1="20" y1="352" x2="440" y2="352" class="floor" />
+        <ellipse cx="368" cy="352" rx="44" ry="6" class="shadow" />
+        <!-- base -->
+        <rect x="50" y="330" width="80" height="22" rx="6" class="metal" />
+        <g class="arm">
+          <line x1="90" y1="330" x2="200" y2="175" class="limb" /><line x1="90" y1="330" x2="200" y2="175" class="limb-in" />
+          <g class="fore">
+            <line x1="200" y1="175" x2="322" y2="184" class="limb" /><line x1="200" y1="175" x2="322" y2="184" class="limb-in" />
+            <circle cx="200" cy="175" r="13" class="joint" />
+            <!-- gripper -->
+            <g class="claw-l"><path d="M318 186 L306 222 L316 226 L330 192Z" class="metal" /></g>
+            <g class="claw-r"><path d="M326 186 L352 220 L344 228 L318 196Z" class="metal" /></g>
+            <circle cx="322" cy="184" r="10" class="joint" />
+            <!-- the page -->
+            <g class="drop">
+              <rect x="310" y="214" width="42" height="54" rx="4" class="page" />
+              <path d="M318 228 h26 M318 238 h26 M318 248 h18" class="page-lines" />
+            </g>
+          </g>
+        </g>
+        <circle cx="90" cy="330" r="14" class="joint" />
+      </svg>
+    </div>
+  </main>
+</body>
+</html>
