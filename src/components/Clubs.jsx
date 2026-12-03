@@ -5,7 +5,7 @@ import { SectionHead, Reveal, Counter, ease } from './bits.jsx'
 
 function GrowthBars({ from, to }) {
   const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-60px' })
+  const inView = useInView(ref, { once: true, margin: '-60px 0px -60px 0px' })
   const pct = Math.round(((to - from) / from) * 100)
   return (
     <div className="growth" ref={ref}>

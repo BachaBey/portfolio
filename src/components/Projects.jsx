@@ -102,7 +102,7 @@ function ProjectCard({ p, i, onOpen }) {
       data-cursor-label="Close-up"
       initial="hidden"
       whileInView="show"
-      viewport={{ once: true, margin: '-60px' }}
+      viewport={{ once: true, margin: '-60px 0px -60px 0px' }}
       variants={{ hidden: { opacity: 0, y: 60 }, show: { opacity: 1, y: 0 } }}
       transition={{ duration: 1, ease, delay: (i % 2) * 0.1 }}
     >

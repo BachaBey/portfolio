@@ -10,7 +10,7 @@ export function Reveal({ children, delay = 0, y = 28, className, as = 'div' }) {
       className={className}
       initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '-60px' }}
+      viewport={{ once: true, margin: '-60px 0px -60px 0px' }}
       transition={{ duration: 0.9, ease, delay }}
     >
       {children}
@@ -27,7 +27,7 @@ export function SplitText({ text, className, delay = 0, as = 'span' }) {
       className={className}
       initial="hidden"
       whileInView="show"
-      viewport={{ once: true, margin: '-40px' }}
+      viewport={{ once: true, margin: '-40px 0px -40px 0px' }}
       transition={{ staggerChildren: 0.045, delayChildren: delay }}
       aria-label={text}
     >
@@ -68,7 +68,8 @@ export function SectionHead({ index, label, title, sub }) {
 
 export function Counter({ to, suffix = '', duration = 1.8 }) {
   const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-40px' })
+  // shrink the trigger area only vertically: on phones, numbers near the screen's side edge must still count
+  const inView = useInView(ref, { once: true, margin: '-40px 0px -40px 0px' })
   const [val, setVal] = useState(0)
   useEffect(() => {
     if (!inView) return
@@ -117,7 +118,7 @@ const GLYPHS = '01<>/_#*+=ABCDEFGHKMNRSTXZ'
 // decodes text from random glyphs; runs when it enters the view, or when `play` changes
 export function Scramble({ text, play, className, speed = 1 }) {
   const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-30px' })
+  const inView = useInView(ref, { once: true, margin: '-30px 0px -30px 0px' })
   const [out, setOut] = useState(text)
   const go = play === undefined ? inView : play
   useEffect(() => {

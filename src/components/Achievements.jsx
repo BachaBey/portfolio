@@ -106,7 +106,7 @@ export default function Achievements() {
             className={`board-row place-${a.place} ${a.photo ? 'has-photo' : ''}`}
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-40px' }}
+            viewport={{ once: true, margin: '-40px 0px -40px 0px' }}
             transition={{ duration: 0.8, ease, delay: (i % 4) * 0.05 }}
             onPointerEnter={() => a.photo && setPreview(a.photo)}
             onPointerLeave={() => setPreview(null)}
